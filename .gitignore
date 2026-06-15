@@ -1,2 +1,5 @@
+venv
+models/*.pkl
 
+venv/
 models/*.pkl
